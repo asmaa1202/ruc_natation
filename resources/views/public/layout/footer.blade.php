@@ -1,4 +1,13 @@
-
+<style>
+    .footer-area .footer-logo img.ruc-footer-logo {
+        display: block;
+        width: auto;
+        height: clamp(110px, 12vw, 150px);
+        max-width: 100%;
+        object-fit: contain;
+        object-position: left center;
+    }
+</style>
 
 <footer>
     <!-- Footer Start-->
@@ -9,9 +18,22 @@
                     <div class="single-footer-caption">
                         <div class="single-footer-caption">
                             <!-- logo -->
-                            <div class="footer-logo">
+                            {{-- <div class="footer-logo">
                                 <a href="index.html"><img src="assets/img/logo/logo2_footer.png" alt=""></a>
+                            </div> --}}
+
+
+                            <div class="footer-logo">
+                                <a href="{{ url('/') }}">
+                                    <img class="ruc-footer-logo"
+                                        src="{{ asset('assets/img/logo/logo2_footer.png') }}"
+                                        alt="RUC Natation — Accueil">
+                                </a>
                             </div>
+
+
+
+
                             <div class="footer-tittle">
                                 <div class="footer-pera">
                                     <p>Suscipit mauris pede for con sectetuer sodales adipisci for cursus fames lectus tempor da blandit gravida sodales  Suscipit mauris pede for con sectetuer sodales adipisci for cursus fames lectus tempor da blandit gravida sodales  Suscipit mauris pede for sectetuer.</p>
@@ -94,8 +116,6 @@
     <!-- Footer End-->
 </footer>
 
-<!-- Assure-toi d'avoir inclus Font Awesome v6+ dans le <head> -->
-<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> -->
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
